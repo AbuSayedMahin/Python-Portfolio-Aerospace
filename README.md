@@ -32,7 +32,9 @@ BEng Aerospace Engineering | UWE Bristol, UK
 
 🔗 Connect
 - LinkedIn: https://www.linkedin.com/in/abu-sayed-mahin-9b6b972a3/
-- Email: sayedmahin37@gmail.com
+- Email: abu2.mahin@live.uwe.ac.uk (University Email)
+- sayedmahin37@gmail.com (Personal Email)
+
 
 
 *Projects developed for UK aerospace industry applications with focus on CAA compliance, NetZero initiatives, and UK-specific datasets.*
